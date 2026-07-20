@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registartion form</title>
+</head>
+<body>
+<h1>Registration Form</h1>
+<form method="POST">
+    <label style="margin-right:10px; margin-bottom:20px;">Student name<input type="text" name="username" placeholder="enter your Name"></label>
+    <label style="margin-right:10px; margin-bottom:20px;">RollNumber<input type="text" name="roll" maxlength="10"placeholder="rollNumber"></label>
+    <label style="margin-right:10px; margin-bottom:20px;">Branch<input type="text" name="branch" aria-placeholder="Enter your Branch"> </label>
+    <label style="margin-top:10px; margin-bottom:20px;">CGPA<input type="number" min="0" max="10" step="0.01" placeholder="CGPA" name="cgpa"></label><br><br>
+    <input type="submit" value="register">
+</form>
+<h2>Student Details</h2>
+<p> Welcome {{username}}</p>
+<p>Branch:{{branch}}</p>
+<p>CGPA:{{cgpa}}</p>
+</body>
+</html>
