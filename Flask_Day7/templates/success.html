@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View</title>
+</head>
+<body>
+{% if student_name  %}
+   <h1>Welcome {{student_name}}</h1>
+    {%if age >= 18 and age <= 100 %}
+     <p><b>Adult</b></p>
+    {%else%}
+    <p><b>Minor</b></p>
+    {%endif%}
+
+    {% if cgpa>=9 %}
+       <p style="color:green;">Excellent</p>
+    {% elif cgpa>=8 and cgpa<9 %}
+      <p style="color:Orange;"> Very Good</p>
+    {% elif cgpa >= 7 and cgpa < 8 %}
+        <p style="color:lightOrange;">Good</p>
+    {% elif cgpa >= 6 and cgpa < 7 %}
+          <p style="color:DodgerBlue;">Needs Improvement</p>
+    {% else %}
+          <p style="color:red;">Not Good</p>
+    {% endif %}
+
+  {% else %}
+  <h1> No Student found</h1>
+  {%endif%}
+</body>
+</html>
