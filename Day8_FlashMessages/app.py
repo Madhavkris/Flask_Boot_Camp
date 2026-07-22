@@ -3,7 +3,7 @@ app = Flask(__name__)
 app.secret_key= "development_secert_key"
 @app.route('/',methods=["GET","POST"])
 def home():
-    flash("Registration Successful")
+    #flash("Registration Successful")
     if request.method == "POST":
         username=request.form.get("username")
         email=request.form.get("email")

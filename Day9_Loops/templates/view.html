@@ -1,0 +1,27 @@
+{%extends "layout.html" %}
+{%block content%}
+  <h1>Student Details</h1>
+  <table border="2" class="table"
+  style="width:100% " >
+    <thead style="background-color:lightblue;">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Roll Number</th>
+      <th>Branch</th>
+      <th>CGPA</th>
+    </tr>
+    </thead>
+    <tbody>
+    {% for student in student_list%}
+      <tr>
+        <td>{{student[0]}}</td>
+        <td>{{student[1]}}</td>
+        <td>{{student[2]}}</td>
+        <td>{{student[3]}}</td>
+        <td>{{student[4]}}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+{%endblock%}
