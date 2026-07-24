@@ -1,6 +1,6 @@
 # Flask Boot Camp 🚀
 
-A beginner-friendly Flask learning repository covering the fundamentals of Flask development. This repository contains examples, practice projects, and exercises completed while learning Flask for backend web development.
+A beginner-friendly Flask learning repository covering the fundamentals of Flask development. This repository contains examples, practice projects, and exercises completed  by me while learning Flask for backend web development.
 
 ---
 
@@ -33,6 +33,7 @@ Topics covered include:
 - Flask
 - HTML5
 - CSS3
+- Javascript
 - Jinja2
 - SQLite3
 - Bootstrap
@@ -138,7 +139,7 @@ Feel free to fork this repository and submit a pull request.
 
 ## 📜 License
 
-This repository is created for educational purposes.
+This repository is created for learners.
 
 ---
 
@@ -146,8 +147,9 @@ This repository is created for educational purposes.
 
 **Madhav Krishna**
 
+
 GitHub: https://github.com/Madhavkris
 
-LinkedIn: *(Add your LinkedIn profile here)*
+LinkedIn: https://linkedin.com/in/madhavkrishnam
 
-⭐ If you found this repository useful, consider giving it a star!
+⭐ If you found this repository useful, consider giving it a star and follow me in GitHub!

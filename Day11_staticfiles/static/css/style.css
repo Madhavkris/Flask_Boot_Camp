@@ -1,0 +1,20 @@
+.nav-button{
+   background-color:white;
+   color:black;
+   margin-left:20px;
+   margin-right:20px;
+   border:10px;
+   border-radius:2px;
+   height:fit-content;
+   width:fit-content;
+}
+.home-content{
+background-color:lightgray;
+text-align:center;
+font-family:Arial;
+}
+.nav-links{
+color:lightblue;
+margin-left:20px;
+margin-right:10px;
+}
