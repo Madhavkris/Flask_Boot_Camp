@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+{% block content %}
+{% for message in get_flashed_messages() %}
+    <p>{{ message }}</p>
+{% endfor %}
+<main>
+    {% if patient  %}
+    <h2>Update Patient Details</h2>
+    <form method="POST">
+        <div class="form-group">
+            <label for="id">Patient ID</label>
+            <input id="id" name="patient_id" type="text" value="{{ patient[1] }}" required>
+        </div>
+       <div class="form-group">
+            <label for="name">Name</label>
+
+            <input id="name" name="patient_name" type="text" value="{{ patient[2] }}" required>
+       </div>
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input id="age" name="patient_age" type="number" min="0" max="110" step="1" value="{{ patient[3] }}" required>
+        </div>
+        <div class="form-group">
+            <label for="blood_type">Blood Group</label>
+            <!-- FIXED: Changed name from patient_blood_group to patient_blood_type -->
+            <select id="blood_type" name="patient_blood_type" required>
+                <option value="">Please select an option</option>
+                <!-- FIXED: Pre-selects the patient's existing database blood type using inline Jinja conditionals -->
+                <option value="A+" {% if patient_blood_type =='A+' %} selected{% endif %}>A+</option>
+                <option value="A-" {% if patient_blood_type =='A-' %} selected{% endif %}>A-</option>
+                <option value="B+" {% if patient_blood_type=='B+' %} selected{% endif %}>B+</option>
+                <option value="B-" {% if  patient_blood_type=='B-' %} selected{% endif %}>B-</option>
+                <option value="AB+" {% if patient_blood_type =='AB+'%} selected{% endif %}>AB+</option>
+                <option value="AB-" {% if patient_blood_type =='AB-' %} selected{% endif %}>AB-</option>
+                <option value="O+" {% if patient_blood_type =='O+' %} selected{% endif %}>O+</option>
+                <option value="O-" {% if patient_blood_type =='O-' %} selected{% endif %}>O-</option>
+            </select>
+        </div>
+        <div class="form-submit"><button type="submit">Update Record</button></div>
+    </form>
+    {% else %}
+    <h2>Patient id is not found</h2>
+    {% endif %}
+    <br>
+    <a href="{{ url_for('view_patient') }}"><button>Back to List</button></a>
+</main>
+{% endblock %}

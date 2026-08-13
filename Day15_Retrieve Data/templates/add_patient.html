@@ -1,0 +1,31 @@
+{% extends "layout.html" %}
+{% block content %}
+    {% for message  in get_flashed_messages() %}
+       <p>{{message}}</p>
+    {% endfor %}
+<main>
+<form method="POST">
+    <div class="form-group">
+    <label for="id">Patient ID<input id="id"  name="patient_id" type="text"></label></div>
+   <div class="form-group"> <label for="name">Name<input id="name" name="patient_name" type="text"></label></div>
+    <div class="form-group"><label for="age" >Age<input id="age" name="patient_age" type="number" min="0" max="110" step="1"></label></div>
+    <div class="form-group">
+        <label for="blood_type">Blood Group</label>
+            <select id="blood_type" name="patient_blood_type" required>
+                <option value="">Please select an option</option>
+                <option value="A+" {% if  patient_blood_type =='A+' %} selected{% endif %}>A+</option>
+                <option value="A-" {% if  patient_blood_type =='A-' %} selected{% endif %}>A-</option>
+                <option value="B+" {% if  patient_blood_type =='B+' %} selected{% endif %}>B+</option>
+                <option value="B-" {% if  patient_blood_type =='B-' %} selected{% endif %}>B-</option>
+                <option value="AB+" {% if  patient_blood_type =='AB+'%} selected{% endif %}>AB+</option>
+                <option value="AB-" {% if  patient_blood_type =='AB-' %} selected{% endif %}>AB-</option>
+                <option value="O+" {% if  patient_blood_type =='O+' %} selected{% endif %}>O+</option>
+                <option value="O-" {% if  patient_blood_type =='O-' %} selected{% endif %}>O-</option>
+            </select>
+    </div>
+    <div class="form-submit"><button type="submit">Register</button></div>
+</form>
+<a href="{{url_for('dashboard')}}"><button>Back</button></a>
+<a href="{{url_for('add_patient')}}"><button>Add Patient</button></a>
+    </main>
+{% endblock %}

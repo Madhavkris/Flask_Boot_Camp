@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+{% block content %}
+     {% for message in get_flashed_messages() %}
+       <h3>{{message}}</h3>
+     {% endfor %}
+    <table border="3">
+      <thead>
+      <tr>
+        <th>ID</th>
+        <th>Patient ID</th>
+        <th>Patient Name</th>
+        <th>Patient Age</th>
+        <th>Blood Group</th>
+        <th>Action</th>
+      </tr>
+      </thead>
+        <tbody>
+        {% for patient in patient_details %}
+        <tr>
+          <td>{{patient[0]}}</td>
+          <td>{{patient[1]}}</td>
+          <td>{{patient[2]}}</td>
+          <td>{{patient[3]}}</td>
+          <td>{{patient[4]}}</td>
+          <td><a href="{{ url_for('update_patients',table_id=patient[0])}}"><button>Edit</button></a></td>
+        </tr>
+          {% endfor %}
+        </tbody>
+
+    </table>
+    <a href="{{ url_for('dashboard')}}"><button>Back</button></a>
+
+{% endblock %}

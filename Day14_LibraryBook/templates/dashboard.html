@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% block content %}
+{% if books %}
+ <table border="2">
+     <thead>
+     <tr>
+         <th>ID</th>
+         <th>Title</th>
+         <th>Author</th>
+         <th>ISBN</th>
+         <th>Price (Rs.)</th>
+     </tr>
+     </thead>
+     <tbody>
+      {% for book in books %}
+       <tr>
+           <td>{{book[0]}}</td>
+           <td>{{book[1]}}</td>
+           <td>{{book[2]}}</td>
+           <td>{{book[3]}}</td>
+           <td>{{book[4]}}</td>
+       </tr>
+     </tbody>
+     {% endfor %}
+ </table>
+{% else %}
+ <h3>No Book is found</h3>
+{% endif %}
+{% endblock %}

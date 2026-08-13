@@ -8,14 +8,30 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="854a88e4-9e80-45bb-b44a-9570d00e6475" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/static/css/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/static/js/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/templates/about.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/templates/contact.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/templates/home.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Day11_staticfiles/templates/layout.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/static/js/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/templates/delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/templates/search.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/templates/update.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day12sqlite_integration/templates/view.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day14_LibraryBook/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day14_LibraryBook/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day14_LibraryBook/templates/add_book.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day14_LibraryBook/templates/dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day14_LibraryBook/templates/layout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/add_patient.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/layout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/search_patient.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/update_patients.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day15_Retrieve Data/templates/view_patient.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day20_Mysqlwithflask/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day20_Mysqlwithflask/mysql_test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,8 +41,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -41,21 +57,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.app (1).executor": "Run",
-    "Python.app.executor": "Run",
-    "Python.database.executor": "Run",
-    "Python.test.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/DELL/Desktop/Flask_BootCamp",
-    "run.code.analysis.last.selected.profile": "pProject Default"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.app (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.app (2).executor&quot;: &quot;Run&quot;,
+    &quot;Python.app (3).executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.database (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.database.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mysql_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/DELL/Desktop/Flask_BootCamp&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="app (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Flask_BootCamp" />
@@ -66,11 +86,33 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Flask_Day2" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../Day12sqlite_integration" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../Day12sqlite_integration/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="app (3)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Flask_BootCamp" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Day12sqlite_integration" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Flask_Day2/app.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Day12sqlite_integration/app.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -101,10 +143,57 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="database (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Flask_BootCamp" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Day15_Retrieve Data" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Day15_Retrieve Data/database.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="database" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Flask_BootCamp" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Day14_LibraryBook" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Day14_LibraryBook/database.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.app" />
         <item itemvalue="Python.app (1)" />
+        <item itemvalue="Python.app" />
+        <item itemvalue="Python.database (1)" />
+        <item itemvalue="Python.app (3)" />
+        <item itemvalue="Python.database" />
       </list>
     </recent_temporary>
   </component>
@@ -124,5 +213,16 @@
       <updated>1784076264578</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Day15_Retrieve Data/database.py</url>
+          <line>50</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

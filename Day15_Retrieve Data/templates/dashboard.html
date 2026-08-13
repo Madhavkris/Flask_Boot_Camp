@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block content %}
+
+ <hr>
+<nav class="nav-btn">
+         <a href="{{ url_for('add_patient') }}"><button>Register New Patient</button></a>
+         <a href="{{ url_for('view_patient') }}"><button>View All Patients</button></a>
+         <a href="{{ url_for('search_patient') }}"><button>Search Patient Directory</button></a>
+</nav>
+{% endblock %}

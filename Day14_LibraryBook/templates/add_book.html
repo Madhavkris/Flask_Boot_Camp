@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+
+{% if title %}
+  {% for messages in get_flashed_messages() %}
+   <h3>{{messages}}</h3>
+{%endfor%}
+
+{% else %}
+<h2>Library Store</h2>
+<form method="POST" action="">
+    <label for="title">Book Title<input id="title" name="title" type="text" required></label>
+    <label for="author">Author<input id="author" type="text" name="author" required></label>
+    <label for="isbn">ISB NUMBER<input id="isbn" type="text" name="isbn" required></label>
+    <label for="price">Rs.<input id="price" name="price" type="number" required></label>
+    <input type="submit" value="Upload">
+</form>
+{% endif %}
+{% endblock %}

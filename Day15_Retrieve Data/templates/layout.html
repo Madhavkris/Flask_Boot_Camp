@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Helio Hospital</title>
+</head>
+<body>
+<header>
+        <nav class="header-btn">
+            <a href="{{url_for('dashboard')}}"><button>Home</button></a>
+            <a href="{{url_for('add_patient')}}"><button>Register</button></a>
+            <a href="{{url_for('view_patient')}}"><button>View </button></a>
+            <a href="{{url_for('search_patient')}}"><button>Search</button></a>
+
+        </nav>
+    </header>
+
+    {% block content %}
+
+
+     {% endblock %}
+
+</body>
+</html>

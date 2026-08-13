@@ -1,0 +1,42 @@
+{%extends "layout.html" %}
+{% block content %}
+{% for message in get_flashed_messages() %}
+   <h2>{{message}}</h2>
+{% endfor %}
+<h2>Patient Search</h2>
+<form method="POST">
+    <label>Patient ID<input type="text" name="patient_id" placeholder="enter patient id" required></label>
+    <button type="submit">Search</button>
+</form>
+
+ <table border="3" cellpadding="8" cellspacing="8">
+      {% if patient_details  %}
+      <thead>
+
+      <tr>
+        <th>ID</th>
+        <th>Patient ID</th>
+        <th>Patient Name</th>
+        <th>Patient Age</th>
+        <th>Blood Group</th>
+        <th>Action</th>
+      </tr>
+      </thead>
+
+            <tbody>
+
+            <tr>
+              <td>{{patient_details[0]}}</td>
+              <td>{{patient_details[1]}}</td>
+              <td>{{patient_details[2]}}</td>
+              <td>{{patient_details[3]}}</td>
+              <td>{{patient_details[4]}}</td>
+              <td><a href="{{ url_for('update_patients', table_id=patient_details[0])}}"><button>Edit</button></a></td>
+            </tr>
+            </tbody>
+  {% endif %}
+ </table>
+
+
+<a href="{{url_for('dashboard')}}"><button>Back</button></a>
+{% endblock %}
